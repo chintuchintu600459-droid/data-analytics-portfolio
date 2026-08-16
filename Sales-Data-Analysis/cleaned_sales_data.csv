@@ -1,0 +1,13 @@
+Date,Product,Category,Quantity,Price,Sales
+2026-01-05,Laptop,Electronics,2,55000,110000
+2026-01-08,Mouse,Electronics,10,800,8000
+2026-01-12,Keyboard,Electronics,5,1500,7500
+2026-01-18,Monitor,Electronics,3,12000,36000
+2026-02-02,Laptop,Electronics,1,55000,55000
+2026-02-10,Headphones,Electronics,8,2000,16000
+2026-02-15,Keyboard,Electronics,7,1500,10500
+2026-02-22,Monitor,Electronics,4,12000,48000
+2026-03-03,Mouse,Electronics,15,800,12000
+2026-03-10,Laptop,Electronics,2,55000,110000
+2026-03-18,Headphones,Electronics,6,2000,12000
+2026-03-25,Monitor,Electronics,2,12000,24000
